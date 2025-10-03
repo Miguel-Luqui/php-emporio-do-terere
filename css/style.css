@@ -1,0 +1,252 @@
+body {
+    font-family: "Segoe UI";
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(45deg, #1f6946, #30a77d);
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(45deg, #2a8f5f, #1f6946, #14432d);
+    font-weight: bold;
+    padding: 1rem;
+    text-align: center;
+    height: 80px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2)
+}
+
+.cabecarioLogo {
+    height: 80px;
+    width: 64px;
+    position: absolute;
+    left: 60px;
+}
+
+.background {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.home {
+    text-align: center;
+}
+
+.sobre {
+    color: white;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2)
+}
+
+h1 {
+    font-weight: bold;
+    font-size: 36px;
+}
+
+h2 {
+    color: white;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2)
+}
+
+h3 {
+    color: white;
+    font-size: 18px;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2)
+}
+
+.navegacao {
+    display: inline-block;
+    left: 50%;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.navHome {
+    font-size: 28px;
+}
+
+.navSelecionado {
+    text-decoration: underline;
+    text-decoration-color: white;
+    text-underline-offset: 2px;
+}
+
+section {
+    padding: 2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    display: inline;
+    margin-top: 20px;
+    color: white;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+.labelMensagem {
+    margin-top: 40px;
+}
+
+textarea {
+    padding: 0.5rem;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    max-width: 640px;
+    min-height: 200px;
+    max-height: 400px;
+    margin-bottom: 20px;
+    font-family: "Segoe UI";
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2)
+}
+
+.inputMenor {
+    display: inline;
+    max-width: 320px;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: "Segoe UI";
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2)
+}
+
+::placeholder {
+    color: #bebebe;
+}
+
+.divTermos {
+    align-items: inline;
+}
+
+.termosCheckbox {
+    max-width: fit-content;
+    max-height: fit-content;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.aceitarTermos {
+    max-width: fit-content;
+    max-height: fit-content;
+    text-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+button {
+    margin-top: 1rem;
+    padding: 0.5rem;
+    background-color: limegreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: hand;
+    margin-bottom: 200px;
+    width: 60px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background-color: lime;
+}
+
+.inputBox {
+    padding: 0.5rem;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    max-width: 640px;
+    height: 200px;
+    max-height: 400px;
+    margin-bottom: 20px;
+    background-color: white;
+    overflow: hidden;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2)
+}
+
+.inputBoxMenor {
+    max-width: 320px;
+    padding: 8px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    height: 16px;
+    text-align: left;
+    display: table;
+    overflow: hidden;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.infoContato {
+    display: table-cell;
+    vertical-align: middle;
+    height: 13px;
+    font-size: 14px;
+    max-width: 300px;
+}
+
+.infoMensagem {
+    display: table-cell;
+    vertical-align: middle;
+    height: 13px;
+    font-size: 14px;
+    max-width: 620px;
+}
+
+.voltar {
+    margin-top: 1rem;
+    padding: 0.5rem;
+    background-color: limegreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: hand;
+    margin-bottom: 200px;
+    width: 60px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.voltar:hover {
+    background-color: lime;
+}
+
+footer {
+    background: linear-gradient(45deg, #2a8f5f, #1f6946, #14432d);
+    color: white;
+    display: inline-flex;
+    justify-content: space-between;
+    padding: 1rem;
+    bottom: 0;
+    margin-top: auto;
+    box-shadow: 0 -4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.footerEsquerda {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.footerDireita {
+    text-align: right;
+}

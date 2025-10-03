@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contato - Empório do Tereré</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <img class="cabecarioLogo" src="img/logo.png">
+        <nav class="navegacao">
+            <ul>
+                <li><a href="about.html">Sobre</a></li>
+                <li class="navHome"><a href="index.html">Home</a></li>
+                <li class="navSelecionado"><a href="form.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="contato">
+        <h2>Entre em contato conosco!</h2>
+        <form id="formContato">
+            <label for="nome">Nome:</label>
+            <input class="inputMenor" type="text" id="nome" name="nome" placeholder="Seu Nome">
+            
+            <label for="email">Email:</label>
+            <input class="inputMenor" type="email" id="email" name="email" placeholder="seuemail@email.com">
+
+            <label for="telefone">Telefone:</label>
+            <input class="inputMenor" type="phone" id="phone" name="phone" pattern="\(\d{2}\)\s\d{4,5}-\d{4}$" 
+            onkeydown="return mascaraTelefone(event)" placeholder="(xx) xxxxx-xxxx" required>
+            
+            <label class="labelMensagem" for="mensagem">Mensagem:</label>
+            <textarea type="text" id="mensagem" name="mensagem" placeholder="Sua mensagem."></textarea>
+
+            <div class="divTermos">
+                <input type="checkbox" name="aceitarTermos" id="aceitarTermos" class="termosCheckbox" required />
+                <label for="aceitarTermos" class="aceitarTermos">Eu li e concordo com os termos de serviço</label>
+            </div>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p class="footerEsquerda">Empório do Tereré © 2024</p>
+        <p class="footerDireita">Rua Prudente de Moraes 335, Loanda, Parana 87900-000<br/>(44) 98855-4126</p>
+    </footer>
+
+    <script src="script/script.js"></script>
+</body>
+</html>

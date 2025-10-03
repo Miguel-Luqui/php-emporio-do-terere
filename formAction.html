@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contato - Empório do Tereré</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <img class="cabecarioLogo" src="img/logo.png">
+        <nav class="navegacao">
+            <ul>
+                <li><a href="about.html">Sobre</a></li>
+                <li class="navHome"><a href="index.html">Home</a></li>
+                <li class="navSelecionado"><a href="form.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <script src="script/script.js"></script>
+
+    <section id="contato">
+        <h2>Entre em contato conosco!</h2>
+        <form id="formContato">
+            <label for="nome">Nome:</label>
+            <div class="inputBoxMenor">
+                <p id="nome" class="infoContato"></p>
+            </div>
+            
+            <label for="email">Email:</label>
+            <div class="inputBoxMenor">
+                <p id="email" class="infoContato"></p>
+            </div>
+
+            <label for="telefone">Telefone:</label>
+            <div class="inputBoxMenor">
+                <p id="telefone" class="infoContato"></p>
+            </div>
+            
+            <label class="labelMensagem" for="mensagem">Mensagem:</label>
+            <div class="inputBox">
+                <p id="mensagem" class="infoMensagem"></p>
+            </div>
+
+            <input type="button" class="voltar" value="Voltar" onclick="history.back()">
+        </form>
+    </section>
+
+    <footer>
+        <p class="footerEsquerda">Empório do Tereré © 2024</p>
+        <p class="footerDireita">Rua Prudente de Moraes 335, Loanda, Parana 87900-000<br/>(44) 98855-4126</p>
+    </footer>
+
+    <script>
+        function getQueryParam(param) {
+            var urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(param);
+        }
+
+        document.getElementById("nome").textContent = getQueryParam("name");
+        document.getElementById("email").textContent = getQueryParam("email");
+        document.getElementById("telefone").textContent = getQueryParam("phone");
+        document.getElementById("mensagem").textContent = getQueryParam("message");
+    </script>
+
+</body>
+</html>
